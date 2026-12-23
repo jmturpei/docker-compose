@@ -1,0 +1,9 @@
+services:
+  frontend:
+    image: jmturpei/example-app-frontend
+    ports:
+      - "5001:5001"
+  backend:
+    image: jmturpei/example-app-backend
+    ports:
+      - "8080:8080"
