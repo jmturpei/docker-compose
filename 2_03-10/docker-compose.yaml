@@ -1,6 +1,6 @@
 services:
   frontend:
-    image: jmturpei/example-app-frontend
+    image: jmturpei/example-app-frontend-nginx
     ports:
       - "5001:5001"
   backend:
@@ -8,6 +8,7 @@ services:
     ports:
       - "8080:8080"
     environment:
+      - REQUEST_ORIGIN=http://localhost:8000
       - REDIS_HOST=redis
       - POSTGRES_HOST=db
       - POSTGRES_USER=postgres
