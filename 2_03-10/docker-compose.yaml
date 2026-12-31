@@ -1,12 +1,8 @@
 services:
   frontend:
     image: jmturpei/example-app-frontend-nginx
-    ports:
-      - "5001:5001"
   backend:
     image: jmturpei/example-app-backend
-    ports:
-      - "8080:8080"
     environment:
       - REQUEST_ORIGIN=http://localhost:8000
       - REDIS_HOST=redis
